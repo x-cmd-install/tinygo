@@ -14,15 +14,15 @@ x install tinygo
 
 ## 代码洞察
 
-合计: **205,755** 行代码（覆盖前 5 种语言、共 **2355** 个文件）。
+合计: **197,825** 行代码（覆盖前 5 种语言、共 **2349** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 183,006 | 40,083 | 28,875 | 1761 |
+| Go | 175,057 | 38,648 | 28,034 | 1755 |
 | LLVM | 10,284 | 653 | 2,039 | 105 |
-| Json | 4,145 | 0 | 5 | 399 |
+| Json | 4,162 | 0 | 5 | 399 |
 | AssemblyGAS | 3,526 | 1,399 | 668 | 81 |
-| Makefile | 1,287 | 137 | 113 | 9 |
+| Makefile | 1,289 | 136 | 113 | 9 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,42 +42,42 @@ x install tinygo
 
 ## 发布
 
-- **最新版本**: `v0.44.0` (2026-10-28)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v0.45.0` (2026-12-01)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 17,958 · **Fork**: 1,134 · **开放 issue**: 2,068 · **贡献者**: 277
+- **Star**: 18,151 · **Fork**: 1,137 · **开放 issue**: 2,073 · **贡献者**: 277
 
 ## 累计统计
 
-- **发布数**: 54 · **已合并 PR**: 3663 · **开放 PR**: 166 · **已关闭 issue**: 1673 · **开放 issue**: 395 · **提交数**: 5711
+- **发布数**: 55 · **已合并 PR**: 3673 · **开放 PR**: 146 · **已关闭 issue**: 1677 · **开放 issue**: 396 · **提交数**: 5729
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 394 | 90 | 38 | 61 | 399 |
-| last60d | 2026-10-02 | 2 | 577 | 107 | 72 | 118 | 633 |
-| 90d | 2026-09-02 | 2 | 676 | 116 | 99 | 131 | 836 |
-| last180d | 2026-06-04 | 3 | 797 | 123 | 131 | 145 | 1017 |
-| 360d | 2025-12-06 | 7 | 987 | 129 | 188 | 161 | 1284 |
-| last720d | 2024-12-11 | 12 | 1209 | 139 | 295 | 201 | 1616 |
+| 30d | 2026-11-03 | 1 | 393 | 78 | 40 | 61 | 417 |
+| last60d | 2026-10-04 | 3 | 582 | 91 | 75 | 117 | 651 |
+| 90d | 2026-09-04 | 3 | 684 | 100 | 101 | 132 | 854 |
+| last180d | 2026-06-06 | 4 | 806 | 106 | 134 | 146 | 1035 |
+| 360d | 2025-12-08 | 8 | 997 | 112 | 191 | 162 | 1302 |
+| last720d | 2024-12-13 | 13 | 1218 | 122 | 299 | 202 | 1634 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tinygo0.44.0.darwin-amd64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.darwin-amd64.tar.gz) | 159.8 MiB | `native/darwin/x64` |
-| [tinygo0.44.0.darwin-arm64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.darwin-arm64.tar.gz) | 157.1 MiB | `native/darwin/arm64` |
-| [tinygo0.44.0.linux-amd64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.linux-amd64.tar.gz) | 179.6 MiB | `native/linux/x64` |
-| [tinygo0.44.0.linux-arm.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.linux-arm.tar.gz) | 171.5 MiB | `native/linux/arm` |
-| [tinygo0.44.0.linux-arm64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.linux-arm64.tar.gz) | 174.4 MiB | `native/linux/arm64` |
-| [tinygo0.44.0.windows-amd64.zip](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.windows-amd64.zip) | 171.9 MiB | `native/win/x64` |
-| [tinygo_0.44.0_amd64.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo_0.44.0_amd64.deb) | 179.9 MiB | `runtime/deb/amd64` |
-| [tinygo_0.44.0_arm64.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo_0.44.0_arm64.deb) | 172.2 MiB | `runtime/deb/arm64` |
-| [tinygo_0.44.0_armhf.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo_0.44.0_armhf.deb) | 169.2 MiB | `runtime/deb/armhf` |
+| [tinygo0.45.0.darwin-amd64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.darwin-amd64.tar.gz) | 160.4 MiB | `native/darwin/x64` |
+| [tinygo0.45.0.darwin-arm64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.darwin-arm64.tar.gz) | 157.7 MiB | `native/darwin/arm64` |
+| [tinygo0.45.0.linux-amd64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-amd64.tar.gz) | 180.1 MiB | `native/linux/x64` |
+| [tinygo0.45.0.linux-arm.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-arm.tar.gz) | 172.1 MiB | `native/linux/arm` |
+| [tinygo0.45.0.linux-arm64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-arm64.tar.gz) | 175.0 MiB | `native/linux/arm64` |
+| [tinygo0.45.0.windows-amd64.zip](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.windows-amd64.zip) | 172.6 MiB | `native/win/x64` |
+| [tinygo_0.45.0_amd64.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_amd64.deb) | 180.5 MiB | `runtime/deb/amd64` |
+| [tinygo_0.45.0_arm64.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_arm64.deb) | 172.8 MiB | `runtime/deb/arm64` |
+| [tinygo_0.45.0_armhf.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_armhf.deb) | 169.8 MiB | `runtime/deb/armhf` |
 
 ## 改进这些数据
 
@@ -88,4 +88,4 @@ tinygo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:55:48Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T00:28:54Z._

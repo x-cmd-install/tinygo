@@ -14,15 +14,15 @@ x install tinygo
 
 ## Code insight
 
-Total: **201,647** lines of code across **2378** files in the top 5 languages.
+Total: **202,679** lines of code across **2383** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 178,161 | 38,853 | 28,256 | 1768 |
-| LLVM | 10,317 | 653 | 2,047 | 107 |
+| Go | 178,694 | 38,953 | 28,407 | 1772 |
+| LLVM | 10,820 | 672 | 2,172 | 108 |
 | Json | 4,162 | 0 | 5 | 399 |
-| AssemblyGAS | 3,526 | 1,399 | 668 | 81 |
-| C | 1,514 | 225 | 268 | 23 |
+| AssemblyGAS | 3,528 | 1,399 | 668 | 81 |
+| C | 1,508 | 226 | 268 | 23 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.45.0` (2026-12-01)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 18,177 · **Forks**: 1,138 · **Open issues**: 2,077 · **Contributors**: 278
+- **Stars**: 18,183 · **Forks**: 1,143 · **Open issues**: 2,089 · **Contributors**: 280
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 3689 · **Open PRs**: 141 · **Closed issues**: 1697 · **Open issues**: 380 · **Commits**: 5758
+- **Releases**: 55 · **Merged PRs**: 3703 · **Open PRs**: 151 · **Closed issues**: 1705 · **Open issues**: 384 · **Commits**: 5777
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 402 | 75 | 42 | 59 | 0 |
-| last60d | 2026-10-05 | 3 | 597 | 87 | 78 | 115 | 0 |
-| 90d | 2026-09-05 | 3 | 700 | 95 | 106 | 131 | 0 |
-| last180d | 2026-06-07 | 4 | 817 | 102 | 139 | 144 | 0 |
-| 360d | 2025-12-09 | 8 | 1012 | 108 | 197 | 160 | 0 |
-| last720d | 2024-12-14 | 13 | 1233 | 118 | 304 | 200 | 1663 |
+| 30d | 2026-11-05 | 1 | 407 | 84 | 47 | 59 | 464 |
+| last60d | 2026-10-06 | 3 | 610 | 97 | 84 | 119 | 698 |
+| 90d | 2026-09-06 | 3 | 714 | 105 | 114 | 135 | 902 |
+| last180d | 2026-06-08 | 4 | 830 | 112 | 147 | 147 | 1083 |
+| 360d | 2025-12-10 | 8 | 1026 | 118 | 205 | 164 | 1350 |
+| last720d | 2024-12-15 | 13 | 1247 | 128 | 311 | 204 | 1680 |
 
 ## Release assets
 
@@ -79,6 +79,17 @@ Lowest-scoring checks:
 | [tinygo_0.45.0_arm64.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_arm64.deb) | 172.8 MiB | `runtime/deb/arm64` |
 | [tinygo_0.45.0_armhf.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_armhf.deb) | 169.8 MiB | `runtime/deb/armhf` |
 
+## Distribution status
+
+Reported by **25** distros on [repology.org](https://repology.org/project/tinygo). **3** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.43.0` | ⚠️ outdated |
+| Fedora rawhide | `0.39.0` | ⚠️ outdated |
+| Nix unstable | `0.44.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.43.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for tinygo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tinygo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +99,4 @@ Install metadata for tinygo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:37:29Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:39:41Z._

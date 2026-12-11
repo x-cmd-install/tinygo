@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 168147981,
       "digest": "sha256:75b73c69374a6a71b2e21dedd5d244bb3a8c2fd680c3df2fa5c2576319501979",
-      "download_count": 95,
+      "download_count": 99,
       "created_at": "2026-12-01T21:04:29Z",
       "updated_at": "2026-12-01T21:04:43Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.darwin-amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 165364457,
       "digest": "sha256:3feb25a3f5c0a9f95351724bd587611ff80fba29a6e26100d777ff8fe5c513a7",
-      "download_count": 1156,
+      "download_count": 1206,
       "created_at": "2026-12-01T21:04:29Z",
       "updated_at": "2026-12-01T21:04:43Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 188892242,
       "digest": "sha256:a8557e525b8b125b02ca52b6ece5ec3bd9bda8e6d9a04321a3b3a9c5c82bc8a8",
-      "download_count": 3985,
+      "download_count": 4525,
       "created_at": "2026-12-01T21:04:29Z",
       "updated_at": "2026-12-01T21:04:44Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 180411335,
       "digest": "sha256:880ad73bd82d765f29c1c93cf784e090f44b1c4caf45ac26c40cc4f51b5d0297",
-      "download_count": 30,
+      "download_count": 33,
       "created_at": "2026-12-01T21:04:29Z",
       "updated_at": "2026-12-01T21:04:44Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-arm.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 183539176,
       "digest": "sha256:20884c786bd891a6dc7f195d9fd71ddf2a9554039a039d9d5b986667cfb81576",
-      "download_count": 160,
+      "download_count": 186,
       "created_at": "2026-12-01T21:04:29Z",
       "updated_at": "2026-12-01T21:04:44Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 180935020,
       "digest": "sha256:62c5b0d032720efe67832ae1a54224971d9acd82ac5a3e2f314dcf72d3206e0e",
-      "download_count": 627,
+      "download_count": 693,
       "created_at": "2026-12-01T21:04:43Z",
       "updated_at": "2026-12-01T21:04:58Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.windows-amd64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 189292572,
       "digest": "sha256:f34269122b1dc0982f80d6a95483cffeecdb661f49e81b4307729dd7a33e96ce",
-      "download_count": 2602,
+      "download_count": 2936,
       "created_at": "2026-12-01T21:04:44Z",
       "updated_at": "2026-12-01T21:05:01Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_amd64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 181146790,
       "digest": "sha256:671981f0ddd2f3a26fc5797aa1d6dd7c427e790eece56d5a9bb6d0ea5f96a4c0",
-      "download_count": 320,
+      "download_count": 333,
       "created_at": "2026-12-01T21:04:44Z",
       "updated_at": "2026-12-01T21:05:07Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_arm64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 178053490,
       "digest": "sha256:061e125b6502298a0a31de87ebe16549165f0c87c8df717cd87502e7be1ca688",
-      "download_count": 35,
+      "download_count": 47,
       "created_at": "2026-12-01T21:04:45Z",
       "updated_at": "2026-12-01T21:05:04Z",
       "browser_download_url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_armhf.deb"

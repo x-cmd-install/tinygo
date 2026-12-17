@@ -1,3 +1,17 @@
+- repo: fedora_42
+  subrepo: release
+  srcname: tinygo
+  binnames:
+    - tinygo
+  visiblename: tinygo
+  version: 0.30.0
+  origversion: 0.30.0-4.fc40
+  status: outdated
+  summary: Go compiler for small places
+  licenses:
+    - BSD and APSL 2.0 and ASL 2.0 and CC0 and ISC and MIT and (NCSA or MIT) and Public Domain
+  categories:
+    - Unspecified
 - repo: arch
   subrepo: extra
   srcname: tinygo
@@ -50,20 +64,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: tinygo
-  binnames:
-    - tinygo
-  visiblename: tinygo
-  version: 0.30.0
-  origversion: 0.30.0-4.fc40
-  status: outdated
-  summary: Go compiler for small places
-  licenses:
-    - BSD and APSL 2.0 and ASL 2.0 and CC0 and ISC and MIT and (NCSA or MIT) and Public Domain
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: tinygo
   binnames:
@@ -138,7 +138,7 @@
   binname: tinygo
   visiblename: devel/tinygo
   version: 0.42.0
-  origversion: 0.42.0_3
+  origversion: 0.42.0_4
   status: outdated
   summary: Go compiler for small places
   maintainers:
@@ -259,9 +259,9 @@
 - repo: nix_unstable
   srcname: tinygo
   visiblename: tinygo
-  version: 0.44.0
+  version: 0.45.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Go compiler for small places
   maintainers:
     - muscaln@protonmail.com
@@ -276,7 +276,7 @@
     - tinygo-debugsource
   visiblename: tinygo
   version: 0.43.0
-  origversion: 0.43.0-1.1
+  origversion: 0.43.0-1.2
   status: outdated
   summary: Go toolchain targeting embedded devices and webassembly
   licenses:

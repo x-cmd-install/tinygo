@@ -1,17 +1,26 @@
-- repo: fedora_42
-  subrepo: release
+- repo: nix_stable_25_05
   srcname: tinygo
-  binnames:
-    - tinygo
   visiblename: tinygo
-  version: 0.30.0
-  origversion: 0.30.0-4.fc40
+  version: 0.37.0
+  origversion: null
   status: outdated
   summary: Go compiler for small places
+  maintainers:
+    - madouura@gmail.com
+    - muscaln@protonmail.com
   licenses:
-    - BSD and APSL 2.0 and ASL 2.0 and CC0 and ISC and MIT and (NCSA or MIT) and Public Domain
-  categories:
-    - Unspecified
+    - BSD-3-Clause
+- repo: nix_stable_25_11
+  srcname: tinygo
+  visiblename: tinygo
+  version: 0.39.0
+  origversion: null
+  status: outdated
+  summary: Go compiler for small places
+  maintainers:
+    - muscaln@protonmail.com
+  licenses:
+    - BSD-3-Clause
 - repo: arch
   subrepo: extra
   srcname: tinygo
@@ -64,6 +73,20 @@
   categories:
     - Unspecified
 - repo: fedora_41
+  subrepo: release
+  srcname: tinygo
+  binnames:
+    - tinygo
+  visiblename: tinygo
+  version: 0.30.0
+  origversion: 0.30.0-4.fc40
+  status: outdated
+  summary: Go compiler for small places
+  licenses:
+    - BSD and APSL 2.0 and ASL 2.0 and CC0 and ISC and MIT and (NCSA or MIT) and Public Domain
+  categories:
+    - Unspecified
+- repo: fedora_42
   subrepo: release
   srcname: tinygo
   binnames:
@@ -211,29 +234,6 @@
     - muscaln@protonmail.com
   licenses:
     - BSD-3-Clause
-- repo: nix_stable_25_05
-  srcname: tinygo
-  visiblename: tinygo
-  version: 0.37.0
-  origversion: null
-  status: outdated
-  summary: Go compiler for small places
-  maintainers:
-    - madouura@gmail.com
-    - muscaln@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_25_11
-  srcname: tinygo
-  visiblename: tinygo
-  version: 0.39.0
-  origversion: null
-  status: outdated
-  summary: Go compiler for small places
-  maintainers:
-    - muscaln@protonmail.com
-  licenses:
-    - BSD-3-Clause
 - repo: nix_stable_26_05
   srcname: tinygo
   visiblename: tinygo
@@ -302,3 +302,29 @@
   summary: Go compiler for microcontrollers, WASM, CLI tools
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: tinygo-bin
+  binname: tinygo-bin
+  visiblename: tinygo-bin
+  version: 0.45.0
+  origversion: 0.45.0-3
+  status: newest
+  summary: TinyGo - Go for small spaces
+  maintainers:
+    - jbrandhorst@aur
+    - tinygo-bot@aur
+    - jakebailey@aur
+  licenses:
+    - BSD-3-Clause AND Apache-2.0 WITH LLVM-exception AND Apache-2.0 AND MIT AND ZPL-2.1
+- repo: vaur
+  srcname: tinygo-git
+  binname: tinygo-git
+  visiblename: tinygo-git
+  version: 0.41.1.r6.g1a1506ef
+  origversion: 0.41.1.r6.g1a1506ef-1
+  status: rolling
+  summary: Go compiler for small places. Microcontrollers, WebAssembly, and command-line tools. Based on LLVM.
+  maintainers:
+    - jakebailey@aur
+  licenses:
+    - BSD-3-Clause
